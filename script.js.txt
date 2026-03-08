@@ -1,0 +1,29 @@
+const quantity = document.getElementById("quantity")
+const subscription = document.getElementById("subscription")
+const total = document.getElementById("total")
+
+function calculate(){
+
+let price = 20
+
+let qty = quantity.value
+
+let sub = subscription.value
+
+let result = price * qty
+
+if(sub === "yearly"){
+
+result = result * 10
+
+}
+
+total.innerText = "$" + result
+
+}
+
+quantity.addEventListener("input", calculate)
+
+subscription.addEventListener("change", calculate)
+
+calculate()
